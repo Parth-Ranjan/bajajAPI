@@ -1,0 +1,27 @@
+# Dependencies
+# This folder contains all the downloaded packages and can be rebuilt using 'npm install'.
+/node_modules
+
+# Environment Variables
+# This file contains sensitive information like API keys and should never be committed.
+# Create a .env.example file to list the required variables for other developers.
+.env
+.env.local
+.env.*.local
+
+# Logs
+# Log files are generated during execution and are specific to the environment.
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+# These contain user-specific settings for code editors.
+.vscode/
+.idea/
